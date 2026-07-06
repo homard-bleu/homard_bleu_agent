@@ -1,0 +1,8 @@
+# Firebase cache/temp
+.firebase/
+
+# OS metadata
+.DS_Store
+
+# Node dependency directory (in case you add it later)
+node_modules/
